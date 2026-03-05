@@ -56,6 +56,7 @@ namespace KI_HLADAS
 
 			if (_nLaterTime == 1)
 			{
+
 				_GV.Create();
 				_GV.WriteLog("=====================================");
 				_GV.WriteLog("START PROGRAM");

@@ -14,6 +14,8 @@ namespace KI_HLADAS
 	{
 		public Frm_CalibrationADAS()
 		{
+
+
 			InitializeComponent();
 		}
 	}
