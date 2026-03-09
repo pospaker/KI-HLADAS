@@ -30,8 +30,6 @@ namespace KI_HLADAS
 		Frm_Worker workerDlg = null;
 		Frm_Notice noticeDlg = null;
 		
-
-
 		int _nLaterTime = 0;
 		private Timer StartTimer;
 
@@ -43,25 +41,19 @@ namespace KI_HLADAS
 		private void Frm_MainFrame_Load(object sender, EventArgs e)
 		{
 			Hwnd.mainHwnd = this.Handle;
-
 			StartTimer = new Timer();
 			StartTimer.Interval = 500; // 1초 (ms)
 			StartTimer.Tick += StartTimer_Tick;
 			StartTimer.Start(); // 실행
-
 		}
 		private void StartTimer_Tick(object sender, EventArgs e)
 		{
 			_nLaterTime++;
-
 			if (_nLaterTime == 1)
 			{
-
 				_GV.Create();
 				_GV.WriteLog("=====================================");
 				_GV.WriteLog("START PROGRAM");
-
-
 			}
 
 			if (_nLaterTime == 2)
@@ -245,15 +237,11 @@ namespace KI_HLADAS
 			if (_testMainDlg != null) _testMainDlg.Hide();
 			if (_configDlg != null) _configDlg.Hide();
 			if (_PLCIODlg != null) _PLCIODlg.Hide();
-			if (_calibrationDlg != null) _calibrationDlg.Show();
-			
+			if (_calibrationDlg != null) _calibrationDlg.Show();	
 		}
-
 		private void BTN_ECU_Click(object sender, EventArgs e)
 		{
-
 		}
-
 		private void BTN_READY_Click(object sender, EventArgs e)
 		{
 			Frm_Virtual virtualDlg = new Frm_Virtual();

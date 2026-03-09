@@ -21,14 +21,7 @@ namespace KI_HLADAS
 
 	static class Constants
 	{
-		public const double RollerD = 477.5;        //Roller D
-		public const double MotorRate = 1.111;        //MotorRPM Rate
-
-		public const int FL = 1;
-		public const int FR = 2;
-		public const int RL = 3;
-		public const int RR = 4;
-
+		
 		public const int SubViewWidth = 1850 - 100;
 		public const int SubViewHeight = 950 - 40;
 
@@ -60,8 +53,11 @@ namespace KI_HLADAS
 		/// STEP에 사용되는 상수
 		public const int STEP_WAIT = 0;
 
+        public const int STEP_START_CYCLE = 1;
+        //public const int STEP_START_CYCLE = 1;
 
-		public const int STEP_SCAN_BARCODE = 140;
+
+        public const int STEP_SCAN_BARCODE = 140;
 		public const int STEP_MOVE_WHEELBASE = 150;
 		public const int STEP_READY_POSITION = 160;
 		public const int STEP_CAR_IN = 170;
@@ -123,19 +119,11 @@ namespace KI_HLADAS
 
         public VirtualData virtualData = new VirtualData();
 		public FileLog gLog = new FileLog();
-
 		public PLCRead	PLCRead = new PLCRead();
-		
-
-
 		bool _bTestThreadRun = false;
 
 		public bool IsTestThreadRun() {  return _bTestThreadRun; }
 		public void SetTestThreadRun(bool bRun) { _bTestThreadRun=bRun; }
-
-
-
-
 
 		/////////////////////////////////////////////////////////////////////////////////////
 
@@ -153,7 +141,7 @@ namespace KI_HLADAS
 		{
 			gLog.SetName("PGM");
 
-			PLCRead.Create("192.168.10.119");
+			//PLCRead.Create("192.168.10.119");
 
         }
 
